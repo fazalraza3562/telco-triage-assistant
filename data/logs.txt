@@ -1,0 +1,12 @@
+2024-03-15 09:00:15 INFO [system] router-core-01 system startup complete
+2024-03-15 09:05:22 INFO [bgp] router-core-01 BGP session established with peer 10.0.0.1
+2024-03-15 09:15:33 INFO [interface_mgr] router-core-01 interface Gi0/1 operating normally
+2024-03-15 09:30:05 WARNING [qos_monitor] router-core-01 queue depth increasing on interface Gi0/1
+2024-03-15 09:30:45 WARNING [traffic_mgr] router-core-01 traffic rate approaching capacity on cell-north-12
+2024-03-15 09:31:12 ERROR [interface_mgr] router-core-01 buffer overflow detected, packets dropped
+2024-03-15 09:31:58 WARNING [qos_monitor] router-core-01 RED (random early detection) activated on Gi0/1
+2024-03-15 09:32:30 ERROR [traffic_mgr] router-core-01 congestion avoidance triggered for cell-north-12
+2024-03-15 09:33:15 WARNING [interface_mgr] router-core-01 output queue full on Gi0/1, tail drops occurring
+2024-03-15 09:34:00 INFO [traffic_mgr] router-core-01 attempting traffic shaping on overloaded interface
+2024-03-15 09:35:22 INFO [qos_monitor] router-core-01 queue depth stabilizing
+2024-03-15 09:40:00 INFO [interface_mgr] router-core-01 interface Gi0/1 congestion cleared

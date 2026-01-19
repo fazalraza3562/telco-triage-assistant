@@ -1,0 +1,4 @@
+{"timestamp": "2024-03-15T09:31:00", "alarm_type": "high_utilization_threshold", "node": "router-core-01", "cell": "cell-north-12", "severity": "major", "description": "Interface utilization exceeded 90% on Gi0/1"}
+{"timestamp": "2024-03-15T09:32:30", "alarm_type": "congestion_detected", "node": "router-core-01", "cell": "cell-north-12", "severity": "major", "description": "Traffic congestion detected on uplink interface"}
+{"timestamp": "2024-03-15T09:33:45", "alarm_type": "packet_drop_threshold", "node": "router-core-01", "cell": "cell-north-12", "severity": "warning", "description": "Packet drop rate exceeded 5% threshold"}
+{"timestamp": "2024-03-15T09:34:20", "alarm_type": "latency_threshold", "node": "router-core-01", "cell": "cell-north-12", "severity": "warning", "description": "Round-trip latency exceeded 150ms threshold"}

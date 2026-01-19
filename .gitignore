@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Generated reports (keep folders, ignore content)
+reports/*.md
+reports/*.json
+
+# Eval results (regenerated on each run)
+eval/results.json
+eval/report.md
+
+# OS
+.DS_Store
+Thumbs.db
